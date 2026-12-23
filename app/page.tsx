@@ -187,7 +187,7 @@ export default function Home() {
         </div>
       </header>
 
-      <main className="mx-auto max-w-[1000px] px-3 pb-16 pt-4 sm:px-6">
+      <main className="mx-auto max-w-[1000px] px-3 pb-10 pt-4 sm:px-6">
         {/* Pencarian */}
         <section className="card p-4">
           <div className="mb-3 flex gap-1 rounded-xl border p-1" style={{ background: "var(--surface-2)" }}>
@@ -393,6 +393,13 @@ export default function Home() {
           </div>
         )}
       </main>
+
+      <footer className="no-print mx-auto max-w-[1000px] px-3 pb-8 text-center text-xs sm:px-6" style={{ color: "var(--muted)" }}>
+        Dibuat oleh{" "}
+        <a href="https://audhyno.vercel.app" className="underline underline-offset-2" target="_blank" rel="noopener">
+          Dude Audhyno Danarto
+        </a>
+      </footer>
     </div>
   );
 }
